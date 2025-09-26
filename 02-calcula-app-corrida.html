@@ -1,0 +1,46 @@
+<input placeholder="Distancia em km" id="campoDistanciaEmKM"/>
+<input placeholder="Tempo em minutos" id="campoTempoEmMin"/>
+<button onclick="calcularCorrida()">calcular</button>
+
+
+<script> 
+
+    function formataMoeda(algumValor) {
+       var valorFormatado = algumValor.toFixed(2). replace('.',',');
+        return valorFormatado;
+    }
+
+    function calcularCorrida() {
+        //[PROCESSAMENTO]
+        // Validar na entrada / Fail Fast Validations
+            //Preciso ter a distanciaEmKM
+                //Se tiver a distanciaEmKM, segue o código
+                //Se não, parar por aqui
+        var isCampoDistanciaEstaVazio = campoDistanciaEmKM.value == ''
+        if(isCampoDistanciaEstaVazio) { 
+        //se tem o valor, segue o código
+        alert ('Não temos o valor da distância')}
+        return;
+
+        // organizar as entradas e aplicar a regra de negócio
+        // variavel
+        var tarifaDinamica = 1.4
+        var distanciaEmKM = campoDistanciaEmKM.value * tarifaDinamica;
+        var tempoEmMin = campoTempoEmMin.value * 0.26;
+        var valorDaCorrida = distanciaEmKM + tempoEmMin ;
+
+        //[OUTPUT]
+        alert('O valor da corrida é:' + formataMoeda(valorDaCorrida)) // executa na hora
+}  
+
+
+
+/*
+# App de Corrida
+Preco base da corrida
+Custo fixo
+Horários e regiões de maior movimento
+
+- distancia km
+- tempo em minutos
+*/</script>

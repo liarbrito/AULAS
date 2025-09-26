@@ -1,0 +1,52 @@
+<script>
+    console.log('Fila/Queue');
+    //Qualquer dado
+    // Uma atrás da outra, ordem importa
+    // Quem entra primeiro, sai primeiro
+
+    var fila = [
+        'scripts.js',
+        'style.css',
+        'imagem.png',
+    ];
+    //Adiciona alguem na fila
+    fila.push('doguinho.jpg')
+    // Remove o primeiro da fila
+    fila.shift();
+    //===========================
+    //Receita pra criar filas
+    //===========================
+    // --enqueue: enfileirar
+    // --dequeue: desenfileirar
+
+    class Queue {// Class: Receita pra criar objetos
+        constructor() {
+            this.data = [];
+        }
+
+        print() {
+            console.log(this.data);
+
+        }
+        enqueue () {
+            this.data.push(item)
+        }
+        dequeue () {
+            this.data.shift();
+        }
+
+    }
+    //Desing do cod first
+    var requests = new Queue();
+    // Open Closed
+    //Open: aberto para extensão
+    //Closed: Fechado para modificação
+    requests.enqueue ('scripts.js');
+    requests.print()
+    requests.dequeue ('scripts.js');
+    requests.enqueue ('style.css');
+    requests.enqueue ('imagem.png');
+    requests.enqueue ('doguinho.jpg');
+    requests.print();
+
+</script>
